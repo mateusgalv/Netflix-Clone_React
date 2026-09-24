@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.category-container {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 20px;
+
+    margin-bottom: 30px;
+}

@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+.nav-opt-container {
+    min-height: 41px;
+    width: fit-content;
+    white-space: nowrap;
+
+    padding: 10px 20px;
+    color: rgb(141, 133, 128);
+    margin: 3px;
+}
+
+.active {
+    background-color: rgb(62, 62, 62);
+    color: white;
+    font-weight: bold;
+}
+
+.nav-opt-container:hover {
+    background-color: rgb(38, 38, 38);
+    cursor: pointer;
+}

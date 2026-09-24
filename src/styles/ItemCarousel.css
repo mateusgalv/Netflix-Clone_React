@@ -1,0 +1,11 @@
+.item-carousel-container {
+    display: flex;
+    flex-direction: row;
+
+    gap: 8px;
+
+    width: 100vh;
+    min-height: 140px;
+
+    /* border: 1px solid red; */
+}

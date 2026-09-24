@@ -1,0 +1,15 @@
+.poster-container {
+    /* background-color: aqua; */
+    /* border: 1px solid pink; */
+    border-radius: 10px;
+
+    min-width: 250px;
+}
+
+.poster-container img {
+  display: block;
+  height: auto;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
