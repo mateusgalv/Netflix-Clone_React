@@ -1,28 +1,33 @@
-import { useEffect, useState } from "react";
-
-import "../styles/Movies.css"
+import BigPoster from "../components/BigPoster";
 import ItemCarousel from "../components/ItemCarousel";
+import "../styles/Movies.css"
 
 export default function Movies() {
     const categories = [
         {name: "Popular", url: "https://api.themoviedb.org/3/movie/popular"},
-        {name: "Top Rated", url: "https://api.themoviedb.org/3/movie/top_rated"}
+        {name: "Top Rated", url: "https://api.themoviedb.org/3/movie/top_rated"},
+        {name: "Trending", url: "https://api.themoviedb.org/3/trending/movie/day?"}
     ];
    
     return (
         <div className="movies-container">
-            {
-                categories.map((category, index) => (
-                    <div key={index} className="category-container">
-                        <span className="text-2xl text-white font-semibold">
-                            { category.name }
-                        </span>
-                        <ItemCarousel
-                            url={category.url}
-                        />
-                    </div>
-                ))
-            }
+            <section className="trending-section">
+                <BigPoster type="movie"/>
+            </section>
+            <section className="categories-section">
+                {
+                    categories.map((category, index) => (
+                        <div key={index} className="category-container">
+                            <span className="text-2xl text-white font-semibold">
+                                { category.name }
+                            </span>
+                            <ItemCarousel
+                                url={category.url}
+                            />
+                        </div>
+                    ))
+                }
+            </section>
         </div>
     );
 };

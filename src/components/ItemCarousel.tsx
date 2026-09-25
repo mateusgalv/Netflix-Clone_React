@@ -27,7 +27,7 @@ export default function ItemCarousel({ url }: ItemCarouselProps) {
             const response = await fetch(url, options);
             const data = await response.json();
             setItems(data.results);
-            console.log(data.results)
+            // console.log(data.results);
         };   
         
         fetchItems();

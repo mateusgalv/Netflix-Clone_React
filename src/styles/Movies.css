@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+.movies-container {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+}
+
 .category-container {
     display: flex;
     flex-direction: column;
