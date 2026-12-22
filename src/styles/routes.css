@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+.route-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: left;
+}
+
+.trending-section {
+    position: relative;
+    height: 50vw;
+    max-height: 750px;
+    
+    overflow: hidden;
+    border-radius: 20px;
+
+    background-color: #141414;
+}
+
+.categories-section {
+    /* border: 2px solid green; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;    
+}
+
+.category-container {
+    display: flex;
+    flex-flow: column;
+    gap: 10px;
+
+    /* border: 1px solid blue; */
+    align-items: left;
+    max-height: 200px;
+}
+
+@media (max-width: 900px) {
+    .trending-section {
+        height: 100vw;
+    }
+    .info-container {
+        margin-top: 50%;
+    }
+}

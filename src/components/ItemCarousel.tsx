@@ -12,6 +12,7 @@ type Item = {
 };
 
 export default function ItemCarousel({ url }: ItemCarouselProps) {
+    const [loading, setLoading] = useState(true);
     const [items, setItems] = useState<Item[]>([]);
 
     useEffect(() => {
@@ -27,6 +28,7 @@ export default function ItemCarousel({ url }: ItemCarouselProps) {
             const response = await fetch(url, options);
             const data = await response.json();
             setItems(data.results);
+            setLoading(false);
             // console.log(data.results);
         };   
         
@@ -34,15 +36,23 @@ export default function ItemCarousel({ url }: ItemCarouselProps) {
     }, []);
 
     return (
-        <div className="item-carousel-container">
+        <>
             {
-                items.map((item, index) => (
-                    <Poster
-                        key={index}
-                        backdrop_path={item.backdrop_path}
-                    />
-                ))
+                loading ? (
+                    <div className="item-placeholder"></div>
+                ) : (
+                    <div className="item-container">
+                        {
+                            items.map((item, index) => (
+                                <Poster
+                                    key={index}
+                                    backdrop_path={item.backdrop_path}
+                                />
+                            ))
+                        }
+                    </div>
+                )
             }
-        </div>
+        </>
     )
 }

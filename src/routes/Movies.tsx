@@ -1,6 +1,8 @@
 import BigPoster from "../components/BigPoster";
+import FilterByGenre from "../components/FilterByGenre";
 import ItemCarousel from "../components/ItemCarousel";
-import "../styles/Movies.css"
+
+import "../styles/routes.css";
 
 export default function Movies() {
     const categories = [
@@ -10,7 +12,10 @@ export default function Movies() {
     ];
    
     return (
-        <div className="movies-container">
+        <div className="route-container">
+            <section className="filter-section">
+                <FilterByGenre type="movie"/>
+            </section>
             <section className="trending-section">
                 <BigPoster type="movie"/>
             </section>

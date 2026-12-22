@@ -7,8 +7,8 @@ export default function NavBar() {
         {name: "Início", path: "/"},
         {name: "Séries", path: "/series"},
         {name: "Filmes", path: "/movies"},
-        {name: "Minha Netflix", path: "/"},
-        {name: "Buscar por idiomas", path: "/"}
+        // {name: "Minha Netflix", path: "/"},
+        // {name: "Buscar por idiomas", path: "/"}
     ];
 
     return (

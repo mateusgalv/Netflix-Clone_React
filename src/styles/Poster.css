@@ -1,9 +1,6 @@
 .poster-container {
-    /* background-color: aqua; */
-    /* border: 1px solid pink; */
     border-radius: 10px;
-
-    min-width: 250px;
+    min-width: 300px;
 }
 
 .poster-container img {

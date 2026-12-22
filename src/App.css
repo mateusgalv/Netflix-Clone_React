@@ -7,8 +7,9 @@
 
 .app {
     /* https://cssgradient.io/ */
-    background: rgba(20, 20, 20, 0.08);
-    background: linear-gradient(0deg, rgba(20, 20, 20, 1) 90%, rgba(10, 10, 10, 1) 95%, rgba(0, 0, 0, 1) 100%);
-    height: 100vh;
-    padding: 0px 60px;
+    background-color: #0F171E;
+    /* background: rgba(20, 20, 20, 0.08); */
+    /* background: linear-gradient(0deg, rgba(20, 20, 20, 1) 90%, rgba(10, 10, 10, 1) 95%, rgba(0, 0, 0, 1) 100%); */
+    height: 100%;
+    padding: 90px 30px;
 }

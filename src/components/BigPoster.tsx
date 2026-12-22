@@ -49,7 +49,7 @@ export default function BigPoster({ type }: BigPosterProps) {
     
                     setItem(aux);
                     setLoading(false);
-                    console.log(aux);
+                    // console.log(aux);
                 } catch {
                     console.log('Erro fetchItem BigPoster');
                 }
@@ -60,19 +60,26 @@ export default function BigPoster({ type }: BigPosterProps) {
 
 
     return (
-        <div>
+        <div className="big-poster-container">
             {
                 loading ? (
                     <div className="big-poster-placeholder">
                         Loading...
                     </div>
                 ) : (
-                    <div className="big-poster-container">
+                    <div className="big-poster">
                         <img
                             src={`https://image.tmdb.org/t/p/original${item.backdrop_path}`}
                             className=""
                         />
-                        <span>{item.title}</span>
+                        <div className="info-container">
+                            <p className="text-6xl">{item.title}</p>
+                            <p className="text-lg">{item.overview}</p>
+                        </div>
+                        <div className="btn-container">
+                            <button className="rounded-full text-m font-bold">Assistir</button>
+                            <button className="rounded-full text-m font-bold">Mais informações</button>
+                        </div>
                     </div>
                     
                 )
