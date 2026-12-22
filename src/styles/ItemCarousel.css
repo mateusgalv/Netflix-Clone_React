@@ -1,7 +1,7 @@
 .carousel-container {
     position: relative;
     display: flex;
-    flex-direction: row; 
+    flex-direction: row;
 }
 
 .item-container {
@@ -10,25 +10,29 @@
     flex-direction: row;
 
     gap: 12px;
-
-    width: 100vh;
     min-height: 140px;
+
+    overflow: hidden;
 }
 
 .carousel-arrow {
     position: absolute;
 
     height: 60px;
-    width: 35px;
-    border-radius: 10%;
+    width: 25px;
+    border-radius: 20%;
     background-color: #0F171E;
-    opacity: 50%;
+    opacity: 60%;
 
     color: white;
     z-index: 10;
+
+    align-items: center;
+    justify-content: center;
 }
 
 .carousel-arrow-left {
+    left: 5px;
     top: 50px;
 }
 

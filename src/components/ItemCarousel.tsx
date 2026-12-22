@@ -21,11 +21,10 @@ export default function ItemCarousel({ url }: ItemCarouselProps) {
         if (!carouselRef.current) return;
 
         carouselRef.current.scrollBy({
-            left: direction == "left" ? - 100 : 100,
+            left: direction == "left" ? - 1000 : 1000,
             behavior: "smooth",
         });
 
-        console.log(carouselRef);
     }
 
     useEffect(() => {
@@ -42,7 +41,6 @@ export default function ItemCarousel({ url }: ItemCarouselProps) {
             const data = await response.json();
             setItems(data.results);
             setLoading(false);
-            // console.log(data.results);
         };   
         
         fetchItems();
