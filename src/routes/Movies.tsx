@@ -26,9 +26,11 @@ export default function Movies() {
                             <span className="text-2xl text-white font-semibold">
                                 { category.name }
                             </span>
+                            <div className="">
                             <ItemCarousel
                                 url={category.url}
-                            />
+                                />
+                            </div>
                         </div>
                     ))
                 }

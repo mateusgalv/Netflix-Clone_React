@@ -1,11 +1,42 @@
+.carousel-container {
+    position: relative;
+    display: flex;
+    flex-direction: row; 
+}
+
 .item-container {
+    position: relative;
     display: flex;
     flex-direction: row;
 
-    gap: 8px;
+    gap: 12px;
 
     width: 100vh;
     min-height: 140px;
+}
 
-    /* border: 1px solid red; */
+.carousel-arrow {
+    position: absolute;
+
+    height: 60px;
+    width: 35px;
+    border-radius: 10%;
+    background-color: #0F171E;
+    opacity: 50%;
+
+    color: white;
+    z-index: 10;
+}
+
+.carousel-arrow-left {
+    top: 50px;
+}
+
+.carousel-arrow-right {
+    top: 50px;
+    right: 10px;
+}
+
+.carousel-arrow:hover {
+    opacity: 100%;
 }
