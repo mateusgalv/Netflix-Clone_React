@@ -8,7 +8,10 @@ type ItemCarouselProps = {
 };
 
 type Item = {
-    backdrop_path: string
+    original_name: string,
+    overview: string,
+    backdrop_path: string,
+    genre_ids: number[],
 };
 
 export default function ItemCarousel({ url }: ItemCarouselProps) {
@@ -64,8 +67,11 @@ export default function ItemCarousel({ url }: ItemCarouselProps) {
                         {
                             items.map((item, index) => (
                                 <Poster
-                                key={index}
-                                backdrop_path={item.backdrop_path}
+                                    key={index}
+                                    name={item.original_name}
+                                    overview={item.overview}
+                                    genre_ids={item.genre_ids}
+                                    backdrop_path={item.backdrop_path}
                                 />
                             ))
                         }
