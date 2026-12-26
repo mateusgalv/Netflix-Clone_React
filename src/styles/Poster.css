@@ -12,8 +12,6 @@
     transform: scale(1);
     transform-origin: center;
     transition: transform 0.3s ease;
-    
-    border: 1px solid blue;
 }
 
 .poster-container.hovered {
@@ -77,6 +75,46 @@
     gap: 6px;
     padding: 10px;
     color: white;
+}
+
+.poster-info-btn-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between
+}
+.poster-info-btn-container-left {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+.poster-info-btn-container-right {
+    margin-left: auto;
+}
+
+.poster-info-btn-container button {
+    margin: 10px 3px;
+}
+
+.play-btn {
+    background-color: white;
+    width: 70px;
+    height: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.other-btn {
+    background-color: #424242;
+    color: white;
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
 }
 
 .poster-name {

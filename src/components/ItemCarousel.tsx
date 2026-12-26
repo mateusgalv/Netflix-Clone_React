@@ -44,6 +44,8 @@ export default function ItemCarousel({ url }: ItemCarouselProps) {
             const data = await response.json();
             setItems(data.results);
             setLoading(false);
+
+            console.log(data.results[0])
         };   
         
         fetchItems();
@@ -57,7 +59,7 @@ export default function ItemCarousel({ url }: ItemCarouselProps) {
                 ) : (
                     <div className="carousel-container">
                         <button
-                            className="carousel-arrow carousel-arrow-left"
+                            className="carousel-arrow carousel-arrow-left rounded-full"
                             onClick={() => scroll("left")}
                         >
                             <span className="text-2xl font-bold">&lt;</span>
@@ -77,7 +79,7 @@ export default function ItemCarousel({ url }: ItemCarouselProps) {
                         }
                         </div>
                         <button
-                            className="carousel-arrow carousel-arrow-right"
+                            className="carousel-arrow carousel-arrow-right rounded-full"
                             onClick={() => scroll("right")}
                         >
                             <span className="text-2xl font-bold">&gt;</span>
